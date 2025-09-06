@@ -15,7 +15,7 @@ parameter state_read_read_data = 3;
 parameter state_read_up = 4;
 parameter state_read_done = 5;
 
-// 写操作状态定义
+// 写操作状态定义 川川是大帅逼
 parameter state_write_addr_valid = 6;
 parameter state_write_down = 7;
 parameter state_write_valid = 8;
