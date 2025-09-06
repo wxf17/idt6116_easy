@@ -1,0 +1,61 @@
+# 编译和仿真输出文件
+*.log
+*.o
+*.out
+*.vpi
+*.vvp
+*.fsdb
+*.vcd
+*.vpd
+*.wlf
+*.fst
+*.sdf
+*.sdf.gz
+*.sdf.xz
+*.vcs
+*.syn
+*.ngc
+*.ngd
+*.edf
+*.edn
+*.bit
+*.bin
+*.rpt
+*.html
+*.xml
+*.jou
+*.log
+
+# 临时文件和备份文件
+*~
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 工具特定文件和目录
+.idea/
+.vscode/
+*.cache/
+*.tmp/
+work/
+obj_dir/
+sim/
+build/
+coverage/
+logs/
+reports/
+results/
+
+# 生成的文件列表
+*.f
+*.flist
+*.lst
+*.prj
+*.do
+*.tcl
+
+# 第三方库和工具
+vendor/
+tools/
